@@ -1,4 +1,4 @@
-# Coventry University FBL Publications Search Engine
+# Coventry University Suman Mahato Search Engine Assignment
 
 This project implements a **vertical search engine** comparable to Google Scholar, specialized in retrieving **papers and books published by members of Coventry University's School of Economics, Finance and Accounting**.  
 
@@ -53,34 +53,3 @@ source venv/bin/activate
 ```
 pip install -r requirements.txt
 ```
-## Required Packages
-The project uses the following Python packages:
-Package	Purpose
-- requests:	HTTP requests for web crawling
-- beautifulsoup4:	Parsing HTML content
-- lxml:	HTML parser
-- nltk:	Natural Language Processing (tokenization, stopwords, stemming)
-- scikit-learn:	TF-IDF vectorization and cosine similarity for search ranking
-- pandas:	Data storage and manipulation
-- schedule:	Scheduling automated crawling
-- tqdm:	Progress bars for crawling
-- react axios:  fetching apis
-- tailwindcss:  css utility framework
-
-## Notes
-- Make sure your internet connection is active when running the crawler.
-- The search engine is limited to publications authored by members of the FBL department.
-- Results are ranked based on TF-IDF cosine similarity between user queries and publication data.
-- The crawler can be scheduled using the schedule library to update the index automatically.
-
-## License
-This project is licensed under the MIT License.
-
-# Follow me on:
-- **Facebook:** [CodeSandes](https://www.facebook.com/codesandes)
-- **Instagram:** [@codesandes](https://www.instagram.com/codesandes/)
-- **LinkedIn:** [tmgsandesh](https://www.linkedin.com/in/tmgsandesh/)
-- **YouTube:** [CodeSandesh](https://www.youtube.com/@codesandesh)
-- **TikTok:** [@codesandesh](https://www.tiktok.com/codesandesh/)
-
-
